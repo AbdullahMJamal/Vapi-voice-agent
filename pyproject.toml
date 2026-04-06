@@ -1,0 +1,12 @@
+[project]
+name = "vapi-voice-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.3",
+    "sqlalchemy>=2.0.48",
+    "streamlit>=1.56.0",
+    "unicorn>=2.1.4",
+]
