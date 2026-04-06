@@ -47,7 +47,7 @@ Run the database script to generate the `appointments_db.db` file.
 uv run database.py
 ```
 
-## 💻 Running the Application
+## Running the Application
 
 This project requires running the backend server, exposing it via Ngrok, and configuring Vapi to talk to it.
 
@@ -77,14 +77,8 @@ Open a third terminal window to launch the test dashboard:
 uv run streamlit run dummy_frontend.py
 ```
 
-## 📝 API Endpoints (FastAPI)
+## API Endpoints (FastAPI)
 
 * `POST /schedule_appointment`: Accepts patient details and writes a new row to the SQLite database.
 * `POST /cancel_appointment`: Finds an existing appointment by patient name and date, updating the `cancelled` boolean to `True`.
 * `GET /list_appointments`: Fetches all non-cancelled appointments for a specific date.
-
-
-```
-
-
-
